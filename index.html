@@ -1,83 +1,72 @@
 <!DOCTYPE html>
 <html lang="pl">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Formularz</title>
-    <script src="main.js"></script>
+    <title>Atrakcje turystyczne</title>
     <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <h1>Formularz</h1>
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <h1>Atrakcje turystyczne</h1>
 
     <form id="form">
-      <label for="wojewodztwo">Wybierz województwo:</label>
-      <select id="wojewodztwo">
-        <option value="- Wybierz województwo -">- Wybierz województwo -</option>
-        <option value="dolnośląskie">Dolnośląskie</option>
-        <option value="kujawsko-pomorskie">Kujawsko-pomorskie</option>
-        <option value="lubelskie">Lubelskie</option>
-        <option value="lubuskie">Lubuskie</option>
-        <option value="łódzkie">Łódzkie</option>
-        <option value="małopolskie">Małopolskie</option>
-        <option value="mazowieckie">Mazowieckie</option>
-        <option value="opolskie">Opolskie</option>
-        <option value="podkarpackie">Podkarpackie</option>
-        <option value="podlaskie">Podlaskie</option>
-        <option value="pomorskie">Pomorskie</option>
-        <option value="śląskie">Śląskie</option>
-        <option value="świętokrzyskie">Świętokrzyskie</option>
-        <option value="warmińsko-mazurskie">Warmińsko-mazurskie</option>
-        <option value="wielkopolskie">Wielkopolskie</option>
-        <option value="zachodniopomorskie">Zachodniopomorskie</option>
-      </select>
-      <br /><br />
+        <label for="miejscowoscRegion">Miejscowość/region:</label>
+        <input type="text" id="miejscowoscRegion" />
+        <br /><br />
 
-      <label for="miejscowosc">Rodzaj miejscowości:</label>
-      <div id="miejscowosc">
-        <div>
-          <label for="turystyczna">Turystyczna</label>
-          <input
-            type="radio"
-            id="turystyczna"
-            name="miejscowosc"
-            value="turystyczna"
-          />
-        </div>
-        <div>
-          <label for="historyczna">Historyczna</label>
-          <input
-            type="radio"
-            id="historyczna"
-            name="miejscowosc"
-            value="historyczna"
-          />
-        </div>
-        <div>
-          <label for="wypoczynkowa">Wypoczynkowa</label>
-          <input
-            type="radio"
-            id="wypoczynkowa"
-            name="miejscowosc"
-            value="wypoczynkowa"
-          />
-        </div>
-        <div>
-          <label for="inna">Inna</label>
-          <input type="radio" id="inna" name="miejscowosc" value="inna" />
-        </div>
-      </div>
+        <label for="wojewodztwo">Wybierz województwo:</label>
+        <select id="wojewodztwo">
+            <option value="- Wybierz województwo -">- Wybierz województwo -</option>
+            <option value="dolnośląskie">Dolnośląskie</option>
+            <option value="kujawsko-pomorskie">Kujawsko-pomorskie</option>
+            <option value="lubelskie">Lubelskie</option>
+            <option value="lubuskie">Lubuskie</option>
+            <option value="łódzkie">Łódzkie</option>
+            <option value="małopolskie">Małopolskie</option>
+            <option value="mazowieckie">Mazowieckie</option>
+            <option value="opolskie">Opolskie</option>
+            <option value="podkarpackie">Podkarpackie</option>
+            <option value="podlaskie">Podlaskie</option>
+            <option value="pomorskie">Pomorskie</option>
+            <option value="śląskie">Śląskie</option>
+            <option value="świętokrzyskie">Świętokrzyskie</option>
+            <option value="warmińsko-mazurskie">Warmińsko-mazurskie</option>
+            <option value="wielkopolskie">Wielkopolskie</option>
+            <option value="zachodniopomorskie">Zachodniopomorskie</option>
+        </select>
+        <br /><br />
 
-      <br />
+        <label for="miejscowosc">Rodzaj miejscowości:</label>
+        <div id="miejscowosc">
+            <div>
+                <label for="turystyczna">Turystyczna</label>
+                <input type="radio" id="turystyczna" name="miejscowosc" value="turystyczna" />
+            </div>
+            <div>
+                <label for="historyczna">Historyczna</label>
+                <input type="radio" id="historyczna" name="miejscowosc" value="historyczna" />
+            </div>
+            <div>
+                <label for="wypoczynkowa">Wypoczynkowa</label>
+                <input type="radio" id="wypoczynkowa" name="miejscowosc" value="wypoczynkowa" />
+            </div>
+            <div>
+                <label for="inna">Inna</label>
+                <input type="radio" id="inna" name="miejscowosc" value="inna" />
+            </div>
+        </div>
 
-      <label for="opis">Opis:</label>
-      <textarea id="opis"></textarea>
-      <br /><br />
+        <br />
 
-      <button type="button" onclick="submitForm()">Dodaj</button>
+        <label for="opis">Opis:</label>
+        <textarea id="opis"></textarea>
+        <br /><br />
+
+        <button type="button" id="submitBtn">Dodaj</button>
     </form>
 
     <h2>Wyniki:</h2>
     <div id="wyniki"></div>
-  </body>
+</body>
 </html>
